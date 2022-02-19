@@ -1,9 +1,8 @@
 Anbei eine kleine Übersicht der Control und Sense Inhalte eine KWB Easyfire: 
 
 
+## Contol
 
-
-Contol:
      Kessel.Pumpepuffer = getbit(anData, 2, 7);
       Kessel.Zuendung = getbit(anData, 16, 2);
       Kessel.KeineStoerung = getbit(anData, 3, 0);
@@ -14,12 +13,12 @@ Contol:
       Kessel.Hauptantrieb = getval2(anData, 12, 2, 10, 0);
       Kessel.Hauptantriebtakt = getval2(anData, 10, 2, 10, 0);
 
-     Saugturbine: (Control) getbit(anData, 9, 5)
-     Drehung Saugschlauch links (Control): getbit(anData, 4, 3)
-     Drehung Saugschlauch rechts (Control): getbit(anData, 4, 1)
+     Saugturbine =  (Control) getbit(anData, 9, 5)
+     Drehung Saugschlauch links (Control) =  getbit(anData, 4, 3)
+     Drehung Saugschlauch rechts (Control) =  getbit(anData, 4, 1)
 
 
-Sense: 
+## Sense
       Kessel.photo =  getval2(anData, 32, 2, 0.1, 1);
       Kessel.Kesseltemperatur = getval2(anData, 12, 2, 0.1, 1);
       Kessel.Rauchgastemperatur = getval2(anData, 20, 2, 0.1, 1);
@@ -30,6 +29,6 @@ Sense:
       Kessel.ext = getbit(anData, 4, 7);
       Kessel.Hauptantriebimpuls = getbit(anData, 3, 7);
 
-      Aussentemperatur : (Sense) getval2(anData, 18, 2, 0.1, 1)
+      Aussentemperatur = getval2(anData, 18, 2, 0.1, 1)
 
 
